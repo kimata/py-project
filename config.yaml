@@ -22,10 +22,10 @@ defaults:
         ubuntu_tag: "260104_3efe597c"
         renovate_tag: "260104_3da7b77b"
         # Dockerfile テンプレートのベースイメージ（renovate は py-project 側で更新する）
-        ubuntu_image: "ubuntu:24.04@sha256:4fbb8e6a8395de5a7550b33509421a2bafbc0aab6c06ba2cef9ebffbc7092d90"
+        ubuntu_image: "ubuntu:24.04@sha256:68ee22004a9109b44973313b02ff7b1de250f1de0f5ecb628d73f579aaff33ac"
         node_image: "node:20-slim@sha256:2cf067cfed83d5ea958367df9f966191a942351a2df77d6f0193e162b5febfc0"
         # CI の build-react ジョブ用 node イメージ
-        ci_node_image: "node:24.18@sha256:19cd848a0e073d34bd8cd5545a1b6b4d28489b3e3b607366621ced442bd5f6b4"
+        ci_node_image: "node:24.21@sha256:3d27e5c11e5786e309ec3e03f93ae536eb36e6e5eb3714d5eb3300a36157add0"
         kubectl_tag: "250715_c88f3965"
         # Dockerfile で入れる uv のバージョン。未固定だと install 層がキャッシュされ古い uv のまま
         # (Python の patch 版が更新されない) になるため固定する。上げるとその層から再ビルドされる。
