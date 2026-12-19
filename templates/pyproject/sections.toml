@@ -30,6 +30,9 @@ dev = [
 [tool.uv]
 default-groups = ["dev"]
 exclude-newer = "1 week"
+# NOTE: nodeenv は pyright の間接依存。1.11 以前は nodejs.org の配布一覧に載った
+# プレリリース (例: v27.0.0-alpha) を最新版として選び、バージョンのパースに失敗する
+constraint-dependencies = ["nodeenv>=1.12.0"]
 
 # [tool.uv.sources]
 # my-lib = { path = "../my-py-lib", editable = true }
